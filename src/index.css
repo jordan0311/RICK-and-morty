@@ -1,0 +1,10 @@
+@import 'tailwindcss';
+
+@tailwind utilities;
+
+@layer base {
+    body {
+        @apply border-1 m-0 p-0 bg-[url('/bg.jpg')] bg-cover bg-no-repeat
+    }
+}
+
